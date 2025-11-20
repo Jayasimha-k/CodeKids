@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - CodeKids</title>
+    <link rel="stylesheet" href="../page350_styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h2>Complete Registration</h2>
+            <p>Choose your password and preferences</p>
+            
+            <form action="page005_register_success.html" method="GET">
+                <div class="form-group">
+                    <label for="password">Choose a Password:</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter password">
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm_password">Confirm Password:</label>
+                    <input type="password" id="confirm_password" name="confirm_password" required placeholder="Re-enter password">
+                </div>
+                
+                <div class="form-group">
+                    <label for="language">Preferred Language:</label>
+                    <select id="language" name="language">
+                        <option value="english">English</option>
+                        <option value="kannada">ಕನ್ನಡ (Kannada)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms (with parent's permission)</label>
+                </div>
+                
+                <button type="submit" class="btn-primary">Create Account →</button>
+            </form>
+            
+            <div class="back-link">
+                <a href="page002_signin.html">← Back</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

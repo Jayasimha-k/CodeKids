@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Successful - CodeKids</title>
+    <link rel="stylesheet" href="../page350_styles.css">
+    <meta http-equiv="refresh" content="2;url=../home/page011_home_en.html">
+</head>
+<body>
+    <div class="container">
+        <div class="success-box">
+            <div class="success-icon">✓</div>
+            <h2>Login Successful!</h2>
+            <p>Welcome back, <strong id="username"></strong>!</p>
+            <p class="redirect-message">Redirecting to home page...</p>
+            
+            <a href="../home/page011_home_en.html">
+                <button class="btn-primary">Go to Home Now →</button>
+            </a>
+        </div>
+    </div>
+    
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const username = urlParams.get('username') || 'Student';
+        document.getElementById('username').textContent = username;
+    </script>
+</body>
+</html>

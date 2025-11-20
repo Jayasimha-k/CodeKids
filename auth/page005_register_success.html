@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful - CodeKids</title>
+    <link rel="stylesheet" href="../page350_styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="success-box">
+            <div class="success-icon">✓</div>
+            <h2>Registration Successful!</h2>
+            <p>Your account has been created successfully.</p>
+            <p class="username-display">Welcome, <strong id="username"></strong>!</p>
+            
+            <div class="info-box">
+                <h3>What's Next?</h3>
+                <ul>
+                    <li>Explore fun coding concepts</li>
+                    <li>Watch educational videos</li>
+                    <li>Take quizzes and practice</li>
+                    <li>Track your progress</li>
+                </ul>
+            </div>
+            
+            <a href="../home/page011_home_en.html">
+                <button class="btn-primary">Go to Home Page →</button>
+            </a>
+        </div>
+    </div>
+    
+    <script>
+        // Display username from URL parameters (simple mock)
+        const urlParams = new URLSearchParams(window.location.search);
+        const username = urlParams.get('username') || 'Student';
+        document.getElementById('username').textContent = username;
+    </script>
+</body>
+</html>

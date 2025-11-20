@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CodeKids</title>
+    <link rel="stylesheet" href="../page350_styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h2>Welcome Back!</h2>
+            <p>Login to continue your learning journey</p>
+            
+            <form action="page006_login_success.html" method="GET">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required placeholder="Enter your username">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                </div>
+                
+                <button type="submit" class="btn-primary">Login →</button>
+            </form>
+            
+            <div class="helper-links">
+                <p>Don't have an account? <a href="page002_signin.html">Sign up here</a></p>
+                <p><a href="page009_error.html">Forgot password?</a></p>
+            </div>
+            
+            <div class="back-link">
+                <a href="../index.html">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
